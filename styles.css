@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1440px;
+    color: #FFFFFF;
+    position: relative;
+    display: block;
+    height: 646px;
+
+
+
+
+
+}
+
+header {
+    width: 1440px;
+    /* padding: 20px; */
+    background-color: #D4D8FF;
+    /* height: 80px; */
+    position: relative;
+
+}
+
+
+.home {
+    display: inline-block;
+    width: 52px;
+    left:  800px;
+    position: absolute;
+    
+  
+
+    /* left: 7999px; */
+}
+
+.child {
+    position: absolute;
+    width: 416px;
+    top: 456px;
+    left: 912px;
+    display: block;
+    /* height: 190px; */
+    /* padding-top: 20px;
+    padding-right: 310px; */
+}
+
+span {
+    position: absolute;
+    width: 556px;
+font-size: 72px;
+    top: 239px;
+    left: 112px;
+
+
+    font-family: Work Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 72px;
+color: #292E3D;
+
+
+
+}
+
+.logo {
+    width: 38px;
+    display: inline-block;
+    margin-right: 8px;
+   padding-left: 10px;
+}
+.box{
+   color: black;
+   display: inline;
+   font-weight: ;
+}
+.contact:active{
+     /* position: absolute;
+     left: 1000px; */
+    color:#F9995D;
+   
+   
+    
+}
+.main{
+    display: flex;
+}
+.box{
+  
+    color: #2947A9;
+}
+
+.hero{
+   
+    display: flex;
+}
+/* .head{
+    display: inline;
+} */
+
+
+
+.about{
+    position: absolute;
+    left: 900px;
+}
